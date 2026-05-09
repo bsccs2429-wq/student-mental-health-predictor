@@ -275,7 +275,7 @@ with tab1:
 
     st.markdown('<div class="section-title">Dataset Preview</div>', unsafe_allow_html=True)
     st.dataframe(
-        df.head(15).style.applymap(
+        df.head(15).style.map(
             lambda v: f"color: {RISK_COLORS.get(v, '#e2e8f0')}; font-weight:bold"
             if v in RISK_COLORS else "color: #e2e8f0",
         ),
